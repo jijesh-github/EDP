@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches and bytecode
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE and local config
+.idea/
+.vscode/
+.env
+
+# Runtime folders (keep empty directories in Git)
+uploads/*
+!uploads/.gitkeep
+
+processed/*
+!processed/.gitkeep
+
+results/*
+!results/.gitkeep
+
+models/*
+!models/.gitkeep
+
+figures/*
+!figures/.gitkeep
+
+# Large generated datasets
+data/opd_records.csv
+data/ayush_records.csv
